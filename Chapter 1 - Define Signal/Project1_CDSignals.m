@@ -6,7 +6,11 @@
 clc; clear; close all; warning off
 
 %% Set Parameters of Figures
-set(0,'DefaultFigureWindowStyle','Docked')
+if usejava('desktop')
+    set(0,'DefaultFigureWindowStyle','Docked')
+else
+    set(0,'DefaultFigureWindowStyle','normal','DefaultFigureVisible','off')
+end
 set(0, 'DefaultLineLineWidth', 2, 'DefaultLineMarkerSize', 8, 'DefaultAxesLineWidth', 2, ...
     'DefaultAxesFontName', 'Times New Roman', 'DefaultAxesFontSize', 14, 'DefaultAxesFontWeight', 'Bold');
 set(groot,'DefaultAxesXGrid','on'); set(groot,'DefaultAxesYGrid','on'); ...

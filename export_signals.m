@@ -14,6 +14,7 @@ assert(max(abs(Sin_Wave_n-sin(2*pi*2*n/10)))<1e-12);
 
 fig = gcf;
 set(fig,'WindowStyle','normal','Color','w','Position',[50 50 1800 1400]);
+drawnow;
 exportgraphics(fig,fullfile(out,'continuous_discrete_signals.png'),'Resolution',150);
 
 labels = {'Unit step','Impulse','Rectangular pulse','Sinusoid', ...

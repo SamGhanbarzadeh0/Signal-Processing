@@ -29,6 +29,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          test -s 'Chapter 1 - Define Signal/Figures/continuous_discrete_signals.png'
+          test -s 'Chapter 1 - Define Signal/Figures/continuous_signals.png'
+          test -s 'Chapter 1 - Define Signal/Figures/discrete_signals.png'
           git add 'Chapter 1 - Define Signal/Figures' 'Chapter 1 - Define Signal/Results'
           if ! git diff --cached --quiet; then
             git commit -m "save elementary signal plots"
