@@ -22,6 +22,6 @@ The continuous-time grid contains 2,001 samples, and each discrete sequence cont
 
 Numerical samples: [continuous-time signals](Results/continuous_signals.csv) and [discrete-time signals](Results/discrete_signals.csv).
 
-To export the plots and tables, run these commands from the repository root:
+To export the plots and tables, run this command from the repository root:
 
     run('export_signals.m')
