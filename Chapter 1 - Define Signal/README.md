@@ -24,5 +24,4 @@ Numerical samples: [continuous-time signals](Results/continuous_signals.csv) and
 
 To export the plots and tables, run these commands from the repository root:
 
-    run('Chapter 1 - Define Signal/Project1_CDSignals.m')
     run('export_signals.m')

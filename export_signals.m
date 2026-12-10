@@ -1,3 +1,5 @@
+run(fullfile(fileparts(mfilename('fullpath')),'Chapter 1 - Define Signal','Project1_CDSignals.m'));
+
 root = fileparts(mfilename('fullpath'));
 base = fullfile(root,'Chapter 1 - Define Signal');
 out = fullfile(base,'Figures');
